@@ -1,0 +1,12 @@
+{
+  "name": "Market Buddy — 1,000+ NSE Stocks, Forex & Gold",
+  "short_name": "Market Buddy",
+  "description": "Chat-style technical analysis for the NSE equity universe, Forex pairs, Gold & Silver, plus local paper trading.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e1116",
+  "theme_color": "#0e1116",
+  "icons": [
+    {"src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
